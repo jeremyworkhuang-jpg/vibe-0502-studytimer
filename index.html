@@ -1,14 +1,50 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Timer</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <div class="container">
+        <div class="header">
+            <button id="theme-toggle">Toggle Theme</button>
+        </div>
+        <div class="main">
+            <div class="timer-container">
+                <div id="timer">25:00</div>
+                <div class="timer-controls">
+                    <button id="start-btn">Start</button>
+                    <button id="pause-btn">Pause</button>
+                    <button id="reset-btn">Reset</button>
+                </div>
+            </div>
+            <div class="presence-container">
+                <p><span id="presence-count">0</span> studying now</p>
+            </div>
+            <div class="quote-container">
+                <p id="quote">"The only way to do great work is to love what you do."</p>
+                <p id="quote-author">- Steve Jobs</p>
+                <button id="refresh-quote-btn">New Quote</button>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="todo-container">
+                <h2>To-Do</h2>
+                <ul id="todo-list">
+                    <li>Finish math homework</li>
+                    <li>Read a chapter of a book</li>
+                </ul>
+                <div class="todo-input">
+                    <input type="text" id="todo-input" placeholder="Add a new task">
+                    <button id="add-todo-btn">Add</button>
+                    <button id="remove-todo-btn">Reset</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
 </body>
 </html>
